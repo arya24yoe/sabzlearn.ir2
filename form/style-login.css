@@ -1,0 +1,87 @@
+@font-face{
+    font-family: PortadaARA;
+    src: url(/font/protada/PortadaARA-Bold.otf) ; 
+    font-weight: normal;
+}
+
+body {
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0;
+    margin: 0;
+    text-align: center;
+    font-family: portadaARA;
+}
+
+form h1 {
+    color: #111829;   
+}
+
+form .new {
+    color: #444D5D;
+}
+
+form .new a {
+    color: #20B25A;
+    text-decoration: none;
+}
+
+form input {
+    background-color: transparent;
+    cursor: pointer;
+    outline: none;
+    color: #111829;
+    width: 200px;
+    padding: 10px;
+    border: none;
+    font-family: portadaARA;
+    box-shadow:  0 0 1px #444D5D;
+}
+.dark {
+    background-color: rgb(57, 57, 57);
+  
+    transition: 0.3s;
+  }
+form i {
+    position: relative;
+    left: 30px;
+    top: 4px;
+}
+
+form .btn {
+    background-color: #20B25A;
+    width: 250px;
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-family: portadaARA;
+    color: #fff;
+    font-size: 14px;
+}
+
+::placeholder {
+    font-family: portadaARA;
+}
+
+form .link-email , .link-s {
+    color: #444D5D;
+    font-size: 14px;
+    margin: 50px;
+}
+
+form .link-email {
+    text-decoration: none;
+}
+
+form p {
+    color: #444D5D;
+    font-size: 14px;
+}
+
+form p span {
+    color: #20B25A;
+}
